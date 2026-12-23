@@ -37,7 +37,7 @@ jobs:
           path: .work/published
           persist-credentials: false
       - name: Install the pinned R version
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
         with:
           r-version: renv
           use-public-rspm: false
@@ -55,7 +55,7 @@ jobs:
         run: python3 scripts/release.py verify dist/candidate
       - name: Retain diagnostic logs
         if: failure()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: check-diagnostics
           path: .work/logs
